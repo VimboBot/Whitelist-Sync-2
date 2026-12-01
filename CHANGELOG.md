@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.11.1](https://github.com/VimboBot/Whitelist-Sync-2/compare/v2.11.0...v2.11.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* jar destinationDirectory broke with module dir restructure ([cf92648](https://github.com/VimboBot/Whitelist-Sync-2/commit/cf92648fd83a5bdfad66e1f309dd1161e4a536dd))
+* release-please fails on forks without PAT secret ([57edd92](https://github.com/VimboBot/Whitelist-Sync-2/commit/57edd929d1067d9913022b024ada97b1c767d706))
+
 ## [2.11.0](https://github.com/VimboBot/Whitelist-Sync-2/compare/v2.10.0...v2.11.0) (2026-12-01)
 
 
